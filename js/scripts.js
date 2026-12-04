@@ -291,11 +291,10 @@ document.addEventListener("DOMContentLoaded", () => {
       title: "Voceros del Consejo Comunal",
       images: [
         { src: "img/voceros/vocero_1.png", caption: "Lisbeth Valera - Toma de Decisiones y UBCH." },
-        { src: "img/voceros/vocero_2.png", caption: "Carolina Sanchez - Vocera." },
-        { src: "img/voceros/vocero_3.png", caption: "Pedro Castillo - Vocero Ejecutivo." },
+        { src: "img/voceros/vocero_2.png", caption: "Lilian Azuaje - Vocera." },
         { src: "img/voceros/vocero_4.png", caption: "Jose Guerra - Toma de Desiciones." },
         { src: "img/voceros/vocero_5.png", caption: "Lisbeth Hernandez - Manzanera." },
-        { src: "img/voceros/vocero_6.png", caption: "Antolena Garcia - Vocera." },
+        { src: "img/voceros/vocero_6.png", caption: "Reina Salon - Vocera." },
         { src: "img/voceros/vocero_7.jpeg", caption: "Emilia Colombo - Toma de Desiciones." },
         { src: "img/voceros/vocero_8.jpeg", caption: "Selena Reyes - Listados de Proyectos." }
       ]
